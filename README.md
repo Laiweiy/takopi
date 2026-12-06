@@ -28,3 +28,18 @@ Map<String, List<Post>> postsByUser = postRepo.findByUserIdIn(ids)
 ### Detect N+1 in dev
 Enable Hibernate statistics and watch for `PrepareStatement` count exceeding expected.
 We also have an `@NPlusOneDetector` aspect — look for it in `dev` profile logs.
+
+
+## 🤝 Contributing
+Read contribution guide before submitting PR. Search to avoid duplicate issues.
+## 💬 Support
+- Bug report: https://github.com/Laiweiy/takopi/issues
+- General discussion: https://github.com/Laiweiy/takopi/discussions
+## ⭐ Star History
+[![Star History Chart](https://api.star-history.com/svg?repos=Laiweiy/takopi&type=Date)](https://star-history.com/#Laiweiy/takopi&Date)
+## 🙏 Acknowledgements
+Thanks to all contributors and dependencies.
+## ⚠️ Disclaimer
+For research purpose only. Users must comply with applicable laws.
+## 📄 License
+![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg) © Laiweiy
